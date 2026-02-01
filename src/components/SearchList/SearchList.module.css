@@ -1,0 +1,206 @@
+.searchListContainer {
+  max-width: 700px;
+  margin: 0 auto;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.searchHeader {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.searchHeader h3 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 8px;
+  font-size: 1.4rem;
+}
+
+.searchHeader p {
+  opacity: 0.95;
+  font-size: 0.95rem;
+}
+
+.searchHint {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  font-size: 0.85rem;
+  color: #666;
+  font-style: italic;
+}
+
+.searchSection {
+  margin-bottom: 25px;
+}
+
+.searchLabel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.searchInput {
+  width: 100%;
+  padding: 12px 15px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+.searchInput:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.resultsInfo {
+  margin-bottom: 20px;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.matchInfo,
+.noMatchInfo,
+.totalInfo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.matchIcon,
+.noMatchIcon,
+.totalIcon {
+  font-size: 1.2rem;
+}
+
+.matchCount {
+  color: #4caf50;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.noMatches {
+  color: #f44336;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.totalCount {
+  color: #667eea;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.namesList {
+  max-height: 400px;
+  overflow-y: auto;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 10px;
+  background: #fafafa;
+}
+
+.nameItem {
+  padding: 12px 15px;
+  margin-bottom: 8px;
+  background: white;
+  border-radius: 6px;
+  font-size: 16px;
+  color: #333;
+  transition: all 0.2s;
+  border-left: 4px solid transparent;
+}
+
+.nameItem:hover {
+  background: #f0f0f0;
+  border-left-color: #667eea;
+  transform: translateX(5px);
+}
+
+.nameItem:last-child {
+  margin-bottom: 0;
+}
+
+.highlight {
+  background: linear-gradient(135deg, #ffd700 0%, #ffed4e 100%);
+  color: #333;
+  padding: 2px 4px;
+  border-radius: 3px;
+  font-weight: 700;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.emptyState {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.emptyIcon {
+  font-size: 4rem;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: center;
+  color: #667eea;
+}
+
+.emptyMessage {
+  font-size: 1.5rem;
+  color: #333;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.emptyHint {
+  font-size: 1rem;
+  color: #666;
+  line-height: 1.5;
+}
+
+/* Scrollbar styling */
+.namesList::-webkit-scrollbar {
+  width: 8px;
+}
+
+.namesList::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.namesList::-webkit-scrollbar-thumb {
+  background: #667eea;
+  border-radius: 4px;
+}
+
+.namesList::-webkit-scrollbar-thumb:hover {
+  background: #5568d3;
+}
+
+@media (max-width: 768px) {
+  .searchListContainer {
+    padding: 20px;
+  }
+
+  .nameItem {
+    font-size: 14px;
+    padding: 10px 12px;
+  }
+}
